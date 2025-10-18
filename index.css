@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #001f3f, #0059ff, #00aaff, #00e5ff);
+  background-size: 400% 400%;
+  animation: blueShift 10s ease infinite;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Button styling */
+button {
+  cursor: pointer;
+  width: 220px;
+  height: 90px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #8e80dd, #1d4881);
+  box-shadow: 0 10px 25px rgba(0, 120, 255, 0.4),
+              inset 0 1px 5px rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease-in-out;
+  letter-spacing: 1px;
+}
+
+/* Button hover effect */
+button:hover {
+  background: linear-gradient(90deg, #ff8c00, #ff0080);
+  box-shadow: 0 0 30px rgba(0, 180, 255, 0.7),
+              0 0 60px rgba(0, 100, 255, 0.5);
+  transform: scale(1.08);
+}
+
+/* Button press effect */
+button:active {
+  transform: scale(0.97);
+  box-shadow: 0 5px 15px rgba(0, 80, 200, 0.6);
+}
+
+/* Animated background keyframes */
+@keyframes blueShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
